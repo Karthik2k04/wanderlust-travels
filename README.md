@@ -38,5 +38,5 @@ karthik13.rajanbabu@gmail.com
   right to publish.
 - The quote form is front-end only and does not send data to a server yet.
 
-  ## Live Demo Link
+ ## Live Demo Link
   https://karthik2k04.github.io/wanderlust-travel-website/
