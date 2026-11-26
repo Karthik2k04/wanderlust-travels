@@ -30,7 +30,7 @@ Download `index.html` and open it in any web browser.
 
 ## Contact
 
-KARTHIK.20221CSG0039@presidencyuniversity.in
+karthik13.rajanbabu@gmail.com
 
 ## Notes
 
